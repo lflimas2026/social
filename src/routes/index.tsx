@@ -129,8 +129,8 @@ function Header() {
             Fazer Login
           </Button>
           
-          <Button size="sm" className="bg-gradient-to-r from-insta-pink to-insta-orange hover:from-insta-purple hover:to-insta-pink text-white font-semibold shadow-md rounded-xl hover:scale-105 transition-all duration-350 px-5">
-            Começar Grátis
+          <Button asChild size="sm" className="bg-gradient-to-r from-insta-pink to-insta-orange hover:from-insta-purple hover:to-insta-pink text-white font-semibold shadow-md rounded-xl hover:scale-105 transition-all duration-350 px-5">
+            <a href="https://app.social.runtime.ia.br">Começar Grátis</a>
           </Button>
         </div>
       </Container>
@@ -172,11 +172,13 @@ function Hero() {
 
         {/* Botões CTA */}
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-          <Button size="lg" className="h-14 px-8 rounded-2xl bg-white text-insta-purple hover:bg-insta-orange hover:text-white font-bold shadow-xl transition-all duration-300 hover:scale-105">
-            Começar Grátis <ArrowRight className="ml-2 h-5 w-5" />
+          <Button asChild size="lg" className="h-14 px-8 rounded-2xl bg-white text-insta-purple hover:bg-insta-orange hover:text-white font-bold shadow-xl transition-all duration-300 hover:scale-105">
+            <a href="https://app.social.runtime.ia.br">
+              Começar Grátis <ArrowRight className="ml-2 h-5 w-5 inline-block" />
+            </a>
           </Button>
-          <Button size="lg" variant="outline" className="h-14 px-8 rounded-2xl border-2 border-white/80 bg-transparent text-white hover:bg-white/10 hover:border-white font-bold transition-all duration-300 hover:scale-105">
-            Ver Demo
+          <Button asChild size="lg" variant="outline" className="h-14 px-8 rounded-2xl border-2 border-white/80 bg-transparent text-white hover:bg-white/10 hover:border-white font-bold transition-all duration-300 hover:scale-105">
+            <a href="https://app.social.runtime.ia.br">Ver Demo</a>
           </Button>
         </div>
 
@@ -765,18 +767,19 @@ function Pricing() {
 
               <div className="mt-8">
                 {p.recommended ? (
-                  <Button className="w-full h-12 rounded-xl bg-gradient-to-r from-insta-pink to-insta-orange text-white font-extrabold shadow-lg hover:opacity-90 hover:scale-[1.02] transition-transform">
-                    {p.btnText}
+                  <Button asChild className="w-full h-12 rounded-xl bg-gradient-to-r from-insta-pink to-insta-orange text-white font-extrabold shadow-lg hover:opacity-90 hover:scale-[1.02] transition-transform">
+                    <a href="https://app.social.runtime.ia.br">{p.btnText}</a>
                   </Button>
                 ) : (
                   <Button 
+                    asChild
                     variant={p.btnVariant} 
                     className={cn(
                       "w-full h-12 rounded-xl font-bold hover:scale-[1.02] transition-all",
                       p.name === "Starter" ? "border border-insta-pink text-insta-pink bg-transparent hover:bg-insta-pink/10" : ""
                     )}
                   >
-                    {p.btnText}
+                    <a href="https://app.social.runtime.ia.br">{p.btnText}</a>
                   </Button>
                 )}
               </div>
@@ -1047,8 +1050,10 @@ function CTA() {
               Teste o Social gratuitamente por 14 dias. Sem cartão de crédito. Sem surpresas ou taxas ocultas.
             </p>
             
-            <Button size="lg" className="mt-8 h-14 px-10 rounded-2xl bg-white text-insta-purple hover:bg-insta-orange hover:text-white font-extrabold shadow-xl hover:scale-105 transition-all duration-300">
-              Começar Grátis Agora <ArrowRight className="ml-2 h-5 w-5" />
+            <Button asChild size="lg" className="mt-8 h-14 px-10 rounded-2xl bg-white text-insta-purple hover:bg-insta-orange hover:text-white font-extrabold shadow-xl hover:scale-105 transition-all duration-300">
+              <a href="https://app.social.runtime.ia.br">
+                Começar Grátis Agora <ArrowRight className="ml-2 h-5 w-5 inline-block" />
+              </a>
             </Button>
           </div>
         </div>
